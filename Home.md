@@ -1,1 +1,1 @@
-Welcome to the MineDash wiki!
+[Documentation](https://mending-dev.gitbook.io/docs/minedash)
