@@ -1,0 +1,1 @@
+[Documentation](https://mending-dev.gitbook.io/docs/minedash)
